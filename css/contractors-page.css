@@ -1,0 +1,203 @@
+.contractors_body .header_menu a.is_active {
+    color: #FFFFFF;
+}
+
+.contractors_hero .designers_hero_content {
+    max-width: 985px;
+}
+
+.contractors_hero h1 {
+    max-width: 985px;
+}
+
+.contractors_hero_text {
+    max-width: 580px;
+}
+
+.contractors_actions .btn_dark {
+    min-width: 358px;
+}
+
+.contractors_offer_block {
+    padding-bottom: 78px;
+}
+
+.contractors_offer_block .designers_offer_conditions {
+    flex-direction: column;
+    display: flex;
+    gap: 10px;
+}
+
+.contractors_offer_block .designers_offer_conditions ul {
+    margin-left: 13px;
+}
+
+.contractors_offer_block .contractors_offer_grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.contractors_offer_grid .designers_offer_card {
+    min-height: 380px;
+}
+
+.contractors_offer_grid .price_tariff_head h3 {
+    max-width: 320px;
+}
+
+.contractors_offer_grid .designers_offer_body {
+    padding: 38px 34px 34px;
+}
+
+.contractors_offer_grid .designers_offer_body>p {
+    min-height: 78px;
+    font-size: 17px;
+}
+
+.contractors_library_block .title_left h2 {
+    max-width: 640px;
+}
+
+.contractors_form_block .designer_form_container {
+    grid-template-columns: 538px minmax(0, 1fr);
+}
+
+.contractors_form_block h2 {
+    max-width: 580px;
+}
+
+.contractors_form_checks {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contractors_form_checks span {
+    max-width: 170px;
+}
+
+.contractors_form_btn {
+    width: 407px;
+    max-width: 100%;
+}
+
+.contractors_works_text {
+    max-width: 538px;
+    margin: 18px 0 34px;
+}
+
+.contractors_final_cta h2 {
+    max-width: 900px;
+}
+
+.contractors_final_cta .btn_dark {
+    min-width: 358px;
+}
+
+@media (max-width: 1200px) {
+    .contractors_offer_grid,
+    .contractors_form_block .designer_form_container {
+        grid-template-columns: 1fr;
+    }
+    .contractors_offer_grid .designers_offer_body>p {
+        min-height: auto;
+    }
+    .contractors_form_checks {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .contractors_hero h1 {
+        font-size: 30px;
+        line-height: 130%;
+    }
+    .contractors_actions .btn_dark,
+    .contractors_final_cta .btn_dark {
+        min-width: 0;
+        width: 100%;
+        text-align: center;
+    }
+    .contractors_offer_grid .designers_offer_body {
+        padding: 28px 22px;
+    }
+    .contractors_offer_grid .designers_offer_conditions {
+        grid-template-columns: 1fr;
+    }
+    .contractors_form_checks {
+        grid-template-columns: 1fr;
+    }
+    .contractors_form_btn {
+        width: 100%;
+        min-height: 47px;
+        height: auto;
+        padding: 13px 20px;
+        text-align: center;
+    }
+}
+
+
+/* ========================================================================== */
+
+
+/* Final mobile tuning for contractors page */
+
+
+/* ========================================================================== */
+
+@media (max-width: 1280px) {
+    .contractors_body .header_menu a.is_active,
+    .contractors_body .header_menu a:hover,
+    .contractors_body .catalog_dropdown.is_open>.catalog_toggle,
+    .contractors_body .catalog_dropdown.is_open>.catalog_toggle span {
+        color: #000000 !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .contractors_hero h1 {
+        max-width: 348px;
+        font-size: 30px;
+        line-height: 130%;
+        letter-spacing: -0.05em;
+    }
+    .contractors_hero_text {
+        max-width: 348px;
+    }
+    .contractors_actions .btn_dark,
+    .contractors_final_cta .btn_dark {
+        min-width: 0;
+        width: 100%;
+    }
+    .contractors_offer_block .contractors_offer_grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .contractors_offer_grid .designers_offer_card {
+        min-height: auto;
+    }
+    .contractors_offer_grid .designers_offer_body {
+        padding: 28px 22px;
+    }
+    .contractors_library_block .title_left h2,
+    .contractors_form_block h2,
+    .contractors_final_cta h2 {
+        max-width: 348px;
+    }
+    .contractors_form_block .designer_form_container,
+    .contractors_form_block .project_form_grid {
+        grid-template-columns: 1fr;
+    }
+    .contractors_form_checks {
+        grid-template-columns: 1fr;
+        max-width: none;
+        gap: 12px;
+    }
+    .contractors_form_btn {
+        width: 100%;
+        max-width: 348px;
+    }
+    .contractors_works_text {
+        max-width: 348px;
+        margin: 16px 0 28px;
+    }
+}

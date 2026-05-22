@@ -1,0 +1,10 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_276_358" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+<path d="M39.25 39.25V0.75H0.75V39.25H39.25Z" fill="white" stroke="white" stroke-width="1.5"/>
+</mask>
+<g mask="url(#mask0_276_358)">
+<path d="M38.8208 16.0594C38.7885 16.4082 38.6421 16.7366 38.4043 16.9939L21.1743 35.6557C20.9465 35.904 20.6455 36.0734 20.315 36.1394C20.1069 36.1801 19.893 36.1801 19.685 36.1394C19.3544 36.0734 19.0535 35.904 18.8256 35.6557L1.59557 16.9939C1.35781 16.7366 1.21143 16.4082 1.17908 16.0594C1.1437 15.6884 1.23931 15.3168 1.44932 15.0089L8.59328 4.52879C8.73994 4.3137 8.93691 4.13768 9.16708 4.01604C9.39725 3.8944 9.65365 3.83082 9.91398 3.83082H30.086C30.3463 3.83082 30.6027 3.8944 30.8328 4.01604C31.063 4.13768 31.26 4.3137 31.4066 4.52879L38.5506 15.0089C38.7606 15.3168 38.8562 15.6884 38.8208 16.0594Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.5751 3.83107L11.6631 16.0596L19.9999 36.1396L28.3366 16.0596L22.4246 3.83107" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1.17871 16.0596H38.8205" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
