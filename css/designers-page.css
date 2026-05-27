@@ -751,6 +751,7 @@
     .designers_partner_block .title_flex,
     .designer_library_block .title_flex {
         gap: 24px;
+        flex-direction: column;
     }
     .designer_benefits {
         margin-top: 34px;

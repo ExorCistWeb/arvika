@@ -1131,6 +1131,7 @@ header a {
     font-weight: 500;
     font-size: 18px;
     line-height: 130%;
+    white-space: nowrap;
     color: #C0D2BD;
 }
 
@@ -3068,8 +3069,11 @@ header {
     }
     .home_page .install_step {
         align-items: flex-start;
-        padding: 0 0 22px;
+        padding: 10 0 12px;
         gap: 18px;
+    }
+    .choice_block .title_flex {
+        margin-bottom: 20px;
     }
     .home_page .install_step p {
         margin-left: 0;

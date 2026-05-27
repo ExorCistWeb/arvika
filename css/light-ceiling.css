@@ -631,6 +631,15 @@
         grid-template-columns: 1fr;
         gap: 16px;
     }
+    .best_places_block .title_flex {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .service_light_body img,
+    .brand_page_body img,
+    .profile_brand_body img {
+        height: 100% !important;
+    }
     .work_image {
         height: auto;
         aspect-ratio: 315 / 180;
